@@ -1,0 +1,317 @@
+{
+  "series": "Peggy's 12 Days of Christmas",
+  "premise": "Peggy (83, Palm Beach grandmother) gave her granddaughter Catalina (25, Miami lifestyle model) a notebook labelled BUDGET instead of a present. Catalina must pass 12 challenges to earn her real present. Each episode is one 10s vertical reel with dialogue, ending on a beat that invites comments ('Did she pass?'). Finale on Christmas Day reveals the present: keys to Peggy's cream vintage convertible, note 'Petrol not included, darling.'",
+  "refs": {
+    "catalina": "101baad5-d20c-4f4f-9bf7-1f68bd40d94c",
+    "peggy": {
+      "face": "c0371fad-8ccd-4d9e-9e94-c702038bdcfd",
+      "full_body": "82ab760b-8d4b-4198-9d66-f3119781638e",
+      "superseded": "661843cb-27a4-43fb-b17f-1b4ee58e36bd (wrong look, do not use)"
+    }
+  },
+  "look_rules": {
+    "catalina": "same face, icy-blue cat-shaped eyes, deep bronze tan, long glossy dark-brown wavy hair, curvy figure",
+    "peggy": "glamorous 83-year-old matching her original photos: refined slim face, high cheekbones, grey-green eyes, soft elegant makeup with rose-pink lips, shoulder-length voluminous ash-silver bouffant bob with soft flicked-out waves (NOT curly, NOT pure white), pearl stud earrings, often a double pearl necklace and cream silk blouse, natural proportions, normal-sized head",
+    "convertible": "cream 1960s-style vintage convertible, chrome trim, tan leather seats, no badges or plate text (Day 9 and finale must match)"
+  },
+  "voice_rules": {
+    "catalina": "warm, playful, light Argentine Spanish accent",
+    "peggy": "low, husky, smoky American; unhurried, dry, a little seductive; real pauses; laugh is a soft wicked chuckle, never a giggle; calls people 'darling'"
+  },
+  "generation_rules": [
+    "Image model nano_banana_2, 9:16; pass Catalina's ref plus BOTH Peggy refs (face + full body) whenever Peggy appears",
+    "Video model kling3_0, 10s, 9:16, start_image required",
+    "One action per clip: dialogue clips have only small natural movement; hard physical movement goes in a separate silent clip with start and end frames",
+    "Avoid swimwear/bikini wording (content filter rejected it)",
+    "No on-screen text in prompts except props that need words (e.g. BUDGET notebook)",
+    "Every video prompt names each speaker by look plus voice; only the speaker moves her lips",
+    "Avoid robe/slip/lingerie-adjacent wording as well as swimwear; prefer dressing gown, midi, cocktail dress",
+    "Captions: question last, then 4 hashtags; Peggy-posted episodes (4, 7, 10, 11, 13) tag @catalinabelmonte.mia"
+  ],
+  "episodes": [
+    {
+      "day": 1,
+      "date": "Sun 13 Dec",
+      "title": "The Challenge",
+      "status": "remake (new Peggy look)",
+      "dialogue": [
+        "CATALINA: A budget? Grandma... it's Christmas!",
+        "PEGGY: Twelve challenges, darling. Pass them all... and you get the real present. (soft wicked chuckle)"
+      ],
+      "caption": "She gave me a NOTEBOOK. 📓 12 challenges to earn my real present. Should I even try? 👇 #12DaysOfChristmas #GrandmaKnowsBest #PeggyAndCatalina #AIcomedy",
+      "superseded_start_image_job": "6dd43c40-760b-4ca7-9bf1-ac1ebbb8d880 (old Peggy look, do not reuse)",
+      "superseded_video_job": "eaedade6-27ab-4e7a-8768-ed6d8f392c16 (old Peggy look)",
+      "characters": [
+        "catalina",
+        "peggy"
+      ],
+      "start_image_prompt": "Luxurious Palm Beach living room on Christmas morning, tall decorated Christmas tree with warm fairy lights. CATALINA (25, same face as reference: icy-blue cat-shaped eyes, deep bronze tan, long glossy dark-brown wavy hair, curvy figure) sits on a cream sofa in a green velvet mini dress with long sleeves, holding an open gift box in her lap and, in her other hand, a slim notebook whose cover reads 'BUDGET' in clear neat letters, looking at it in disbelief. PEGGY (glamorous 83-year-old, same face as both Peggy references: refined slim face, high cheekbones, grey-green eyes, soft elegant makeup with rose-pink lips, shoulder-length voluminous ash-silver bouffant bob with soft flicked-out waves (not curly, not pure white), pearl stud earrings, natural proportions, normal-sized head) stands just behind the sofa, looking down over Catalina's shoulder with a small wicked smile, in a cream silk blouse and double pearl necklace. Both faces clearly visible. Vertical 9:16, ultra-realistic photo, natural skin texture, natural hands with five fingers, natural proportions, no text except 'BUDGET' on the notebook, no captions, no logos, no watermark.",
+      "video_prompt": "10-second vertical 9:16 clip, ultra-realistic, continuing exactly from the start image. Scene: Palm Beach living room by the Christmas tree. Catalina sits on the sofa holding an open gift box and a notebook labelled BUDGET; Peggy stands behind her looking over her shoulder. Dialogue, in this exact order: (1) Catalina (the young woman with long dark-brown wavy hair and bronze tan) says in outraged disbelief, holding up the notebook, in a warm, playful voice with a light Argentine Spanish accent: \"A budget? Grandma... it's Christmas!\" (2) Peggy (the 83-year-old woman with the ash-silver bouffant bob and pearls) says slowly, leaning in slightly over Catalina's shoulder, with real pauses, ending with a soft wicked chuckle, never a giggle, in a low, husky, smoky, dry American voice, unhurried, with real pauses: \"Twelve challenges, darling. Pass them all... and you get the real present.\" Keep the word BUDGET on the notebook legible and unchanged. Small natural movement only: breathing, blinking, small head turns and small hand gestures; no walking, no big gestures. Camera static or a very slow push-in. Only the character who is speaking moves her lips; the other listens and reacts with her face. Clear lip-sync. No music, no subtitles, no on-screen text, no other voices.",
+      "editor_notes": "Being remade for the corrected Peggy look: dialogue kept word-for-word as instructed; new start_image_prompt and video_prompt. Hook is the BUDGET notebook in hand in frame one. Added 4 hashtags to caption. 17 words."
+    },
+    {
+      "day": 2,
+      "date": "Mon 14 Dec",
+      "title": "$50 Christmas Dinner",
+      "start_image_prompt": "Bright upscale Miami supermarket aisle with tasteful Christmas decorations. CATALINA (25, same face as reference: icy-blue cat-shaped eyes, deep bronze tan, long glossy dark-brown wavy hair, curvy figure) stands on the left in a white fitted top, high-waisted jeans and gold hoops, holding a single fifty-dollar bill in one hand and a small shopping basket in the other that contains only one bottle of champagne; she looks at the camera with guilty panic. PEGGY (glamorous 83-year-old, same face as both Peggy references: refined slim face, high cheekbones, grey-green eyes, soft elegant makeup with rose-pink lips, shoulder-length voluminous ash-silver bouffant bob with soft flicked-out waves (not curly, not pure white), pearl stud earrings, natural proportions, normal-sized head) stands on the right, close beside her, in a cream tweed jacket, black trousers and big sunglasses pushed up into her hair, holding a quilted handbag, looking down into the basket with one eyebrow raised. Both faces clearly visible, medium two-shot, candid phone-video feel. Vertical 9:16, ultra-realistic photo, natural skin texture, natural hands with five fingers, natural proportions, no text, no captions, no logos, no watermark.",
+      "characters": [
+        "catalina",
+        "peggy"
+      ],
+      "dialogue": [
+        "CATALINA (to Peggy, guilty, fast): Grandma, fifty dollars for Christmas dinner... and I spent forty on champagne.",
+        "PEGGY (looks into the basket, unimpressed): Forty, darling? [pause] Amateur. I'd have spent fifty."
+      ],
+      "caption": "Day 2: Christmas dinner for $50. I spent $40 on champagne. Grandma called me an AMATEUR. 🥂 What would YOU buy with the last $10? 👇 #12DaysOfChristmas #GrandmaKnowsBest #PeggyAndCatalina #AIcomedy",
+      "video_prompt": "10-second vertical 9:16 clip, ultra-realistic, continuing exactly from the start image. Scene: A Miami supermarket aisle. Catalina holds a fifty-dollar bill and a basket containing one bottle of champagne; Peggy stands beside her looking into the basket. Dialogue, in this exact order: (1) Catalina (the young woman with long dark-brown wavy hair and bronze tan) says quickly and guiltily, glancing at the basket, in a warm, playful voice with a light Argentine Spanish accent: \"Grandma, fifty dollars for Christmas dinner... and I spent forty on champagne.\" (2) Peggy (the 83-year-old woman with the ash-silver bouffant bob and pearls) says slowly, unimpressed, after a real pause, ending with a soft wicked chuckle, never a giggle, in a low, husky, smoky, dry American voice, unhurried, with real pauses: \"Forty, darling? ... Amateur. I'd have spent fifty.\" Small natural movement only: breathing, blinking, small head turns and small hand gestures; no walking, no big gestures. Camera static or a very slow push-in. Only the character who is speaking moves her lips; the other listens and reacts with her face. Clear lip-sync. No music, no subtitles, no on-screen text, no other voices.",
+      "editor_notes": "Original had Catalina alone, so Peggy could not win and the joke was only a confession. Put Peggy in frame and gave her the topper ('Amateur. I'd have spent fifty.'), which keeps the one-way joke. Removed the lip-bite stage direction (an extra action). 21 words."
+    },
+    {
+      "day": 3,
+      "date": "Tue 15 Dec",
+      "title": "Wrap It Properly",
+      "start_image_prompt": "Luxurious Palm Beach living room with a tall decorated Christmas tree and warm fairy lights. CATALINA (25, same face as reference: icy-blue cat-shaped eyes, deep bronze tan, long glossy dark-brown wavy hair, curvy figure) sits on a white rug in pink silk pyjamas, proudly holding up towards the camera a lumpy, badly wrapped present covered in crooked sticky tape, a strip of tape stuck in her hair. PEGGY (glamorous 83-year-old, same face as both Peggy references: refined slim face, high cheekbones, grey-green eyes, soft elegant makeup with rose-pink lips, shoulder-length voluminous ash-silver bouffant bob with soft flicked-out waves (not curly, not pure white), pearl stud earrings, natural proportions, normal-sized head) stands beside her in a cream silk blouse, double pearl necklace and wide trousers, holding a perfectly wrapped gold box with a silk bow, looking down at Catalina's present with one eyebrow raised. Vertical 9:16, ultra-realistic photo, natural skin texture, natural hands with five fingers, natural proportions, no text, no captions, no logos, no watermark.",
+      "characters": [
+        "catalina",
+        "peggy"
+      ],
+      "dialogue": [
+        "CATALINA (holding the present up, proud): Done! Perfect!",
+        "PEGGY (deadpan, looking at it): Darling. [pause] That's not a present. [pause] That's a hostage.",
+        "(Catalina's smile drops.)"
+      ],
+      "caption": "Day 3: wrapping challenge. Grandma called my present 'a hostage'. 🎁 Be honest: pass or fail? 👇 #12DaysOfChristmas #GrandmaKnowsBest #PeggyAndCatalina #AIcomedy",
+      "video_prompt": "10-second vertical 9:16 clip, ultra-realistic, continuing exactly from the start image. Scene: Palm Beach living room by the Christmas tree. Catalina sits on the rug holding up a badly wrapped, tape-covered present; Peggy stands beside her holding a perfect gold gift box. Dialogue, in this exact order: (1) Catalina (the young woman with long dark-brown wavy hair and bronze tan) says brightly and proudly, in a warm, playful voice with a light Argentine Spanish accent: \"Done! Perfect!\" (2) Peggy (the 83-year-old woman with the ash-silver bouffant bob and pearls) says deadpan, looking down at the present, with two real pauses, in a low, husky, smoky, dry American voice, unhurried, with real pauses: \"Darling. ... That's not a present. ... That's a hostage.\" After Peggy's last word, Catalina's proud smile slowly drops. Small natural movement only: breathing, blinking, small head turns and small hand gestures; no walking, no big gestures. Camera static or a very slow push-in. Only the character who is speaking moves her lips; the other listens and reacts with her face. Clear lip-sync. No music, no subtitles, no on-screen text, no other voices.",
+      "editor_notes": "'Lost a fight' was mild; 'That's a hostage' lands harder and pays off the tape in her hair. Hook is the present thrust at camera in second one. Robe changed to 'dressing gown' wording for filter safety. 12 words."
+    },
+    {
+      "day": 4,
+      "date": "Wed 16 Dec",
+      "title": "Light Up The Palm",
+      "characters": [
+        "catalina",
+        "peggy"
+      ],
+      "dialogue": [
+        "PEGGY (seated, champagne in hand, not looking up): Higher, darling. Higher.",
+        "CATALINA (on the ladder, tangled in Christmas lights): Grandma, I'm literally on the top step!",
+        "PEGGY (beat, sip, dry): Then grow."
+      ],
+      "caption": "Day 4. I supervised. @catalinabelmonte.mia climbed. Teamwork, darling. 🌴✨ Who's the Peggy in your family? 👇 #12DaysOfChristmas #GrandmaKnowsBest #PeggyAndCatalina #AIcomedy",
+      "superseded_start_image_job": "0c857b3d-046f-413d-820f-a7e8f66b464b (old Peggy look, do not reuse)",
+      "start_image_prompt": "Palm Beach garden at dusk, a tall palm tree half-wrapped in warm Christmas fairy lights. CATALINA (25, same face as reference: icy-blue cat-shaped eyes, deep bronze tan, long glossy dark-brown wavy hair, curvy figure) stands near the top of a ladder beside the palm in a white top and jeans, comically tangled in strings of lights, looking down. Below, PEGGY (glamorous 83-year-old, same face as both Peggy references: refined slim face, high cheekbones, grey-green eyes, soft elegant makeup with rose-pink lips, shoulder-length voluminous ash-silver bouffant bob with soft flicked-out waves (not curly, not pure white), pearl stud earrings, natural proportions, normal-sized head) sits in an elegant cushioned garden chair in a cream silk blouse, double pearl necklace and wide trousers, holding a glass of champagne, not looking up. Both faces visible, full ladder in frame. Vertical 9:16, ultra-realistic photo, natural skin texture, natural hands with five fingers, natural proportions, no text, no captions, no logos, no watermark.",
+      "video_prompt": "10-second vertical 9:16 clip, ultra-realistic, continuing exactly from the start image. Scene: A Palm Beach garden at dusk. Catalina stands on a ladder beside a palm tree, tangled in strings of Christmas lights; Peggy sits below in a garden chair holding a glass of champagne. Catalina stays on the ladder the whole time; no climbing, only a tiny wobble. Dialogue, in this exact order: (1) Peggy (the 83-year-old woman with the ash-silver bouffant bob and pearls) says calmly, without looking up, in a low, husky, smoky, dry American voice, unhurried, with real pauses: \"Higher, darling. Higher.\" (2) Catalina (the young woman with long dark-brown wavy hair and bronze tan) says exasperated, looking down at Peggy, in a warm, playful voice with a light Argentine Spanish accent: \"Grandma, I'm literally on the top step!\" (3) Peggy (the 83-year-old woman with the ash-silver bouffant bob and pearls) says after a small sip and a beat, bone dry, in a low, husky, smoky, dry American voice, unhurried, with real pauses: \"Then grow.\" Small natural movement only: breathing, blinking, small head turns and small hand gestures; no walking, no big gestures. Camera static or a very slow push-in. Only the character who is speaking moves her lips; the other listens and reacts with her face. Clear lip-sync. No music, no subtitles, no on-screen text, no other voices.",
+      "editor_notes": "Joke already strong; kept. Video prompt locks Catalina on the ladder (no climbing = one action) and names each speaker by look so the model doesn't swap voices. Caption rewritten as Peggy posting, tagging Catalina. 16 words. Old start_image_job had the wrong Peggy, so wrote a new start_image_prompt (pass both Peggy refs)."
+    },
+    {
+      "day": 5,
+      "date": "Thu 17 Dec",
+      "title": "Carol For The Ladies",
+      "start_image_prompt": "Elegant Palm Beach drawing room with a grand piano and a Christmas tree. In the foreground on the left, CATALINA (25, same face as reference: icy-blue cat-shaped eyes, deep bronze tan, long glossy dark-brown wavy hair, curvy figure) stands by the piano in a long-sleeved red velvet cocktail dress, holding a carol sheet, nervous smile. Behind her on cream sofas sits a row of glamorous elderly ladies in pearls and silk holding champagne coupes, staring at her critically. PEGGY (glamorous 83-year-old, same face as both Peggy references: refined slim face, high cheekbones, grey-green eyes, soft elegant makeup with rose-pink lips, shoulder-length voluminous ash-silver bouffant bob with soft flicked-out waves (not curly, not pure white), pearl stud earrings, natural proportions, normal-sized head) sits in the centre of the sofa in an emerald silk blouse, clearly visible and in focus, facing the camera. Vertical 9:16, ultra-realistic photo, natural skin texture, natural hands with five fingers, natural proportions, no text, no captions, no logos, no watermark.",
+      "characters": [
+        "catalina",
+        "peggy"
+      ],
+      "dialogue": [
+        "CATALINA (singing sweetly, slightly off-key): Jingle bells, jingle bells...",
+        "PEGGY (leaning slightly towards camera, soft and dry): Twelve friends, darling. Every one would bring a lawyer. [pause] For this... they'd bring two."
+      ],
+      "caption": "Day 5: I sang for Grandma's friends. The lady on the left hasn't blinked since. 🎶 Pass or fail? 👇 #12DaysOfChristmas #GrandmaKnowsBest #PeggyAndCatalina #AIcomedy",
+      "video_prompt": "10-second vertical 9:16 clip, ultra-realistic, continuing exactly from the start image. Scene: Palm Beach drawing room. Catalina stands by the piano in the foreground holding a carol sheet; behind her, Peggy sits in the centre of a sofa among elegant elderly ladies with champagne who stare without expression. Dialogue, in this exact order: (1) Catalina (the young woman with long dark-brown wavy hair and bronze tan) sings sweetly and slightly off-key, in a warm, playful voice with a light Argentine Spanish accent: \"Jingle bells, jingle bells...\" (2) Peggy (the 83-year-old woman with the ash-silver bouffant bob and pearls) says softly, leaning slightly towards the camera as if sharing a secret, ending with a soft wicked chuckle, never a giggle, in a low, husky, smoky, dry American voice, unhurried, with real pauses: \"Twelve friends, darling. Every one would bring a lawyer. ... For this... they'd bring two.\" The other elderly ladies stay silent and still; only Catalina sings and only Peggy speaks. Small natural movement only: breathing, blinking, small head turns and small hand gestures; no walking, no big gestures. Camera static or a very slow push-in. Only the character who is speaking moves her lips; the other listens and reacts with her face. Clear lip-sync. No music, no subtitles, no on-screen text, no other voices.",
+      "editor_notes": "The lawyer line had no connection to the singing; new tag 'For this... they'd bring two' turns it into a verdict on her performance. Made Peggy in focus and facing camera so the model can lip-sync her; told the model the other ladies stay silent. 'Mini dress' -> cocktail dress (brand-safe). 18 words."
+    },
+    {
+      "day": 6,
+      "date": "Fri 18 Dec",
+      "title": "Cookies, Not Charcoal",
+      "start_image_prompt": "Bright white marble Palm Beach kitchen decorated for Christmas. CATALINA (25, same face as reference: icy-blue cat-shaped eyes, deep bronze tan, long glossy dark-brown wavy hair, curvy figure) in a red apron over a white top, a smudge of flour on her cheek, proudly holds out a tray of very burnt, almost black Christmas cookies. PEGGY (glamorous 83-year-old, same face as both Peggy references: refined slim face, high cheekbones, grey-green eyes, soft elegant makeup with rose-pink lips, shoulder-length voluminous ash-silver bouffant bob with soft flicked-out waves (not curly, not pure white), pearl stud earrings, natural proportions, normal-sized head), in a cream silk blouse and double pearl necklace, holds one burnt cookie up between two fingers, inspecting it like a jeweller. Vertical 9:16, ultra-realistic photo, natural skin texture, natural hands with five fingers, natural proportions, no text, no captions, no logos, no watermark.",
+      "characters": [
+        "catalina",
+        "peggy"
+      ],
+      "dialogue": [
+        "CATALINA (hopeful): They're... rustic.",
+        "PEGGY (taps the cookie once on the marble, it clunks; dry): Harold had teeth like these, darling. [pause] God rest him. (soft wicked chuckle)"
+      ],
+      "caption": "Day 6: baking challenge. Rustic is a style. 🍪 Would you risk a bite? 👇 #12DaysOfChristmas #GrandmaKnowsBest #PeggyAndCatalina #AIcomedy",
+      "video_prompt": "10-second vertical 9:16 clip, ultra-realistic, continuing exactly from the start image. Scene: White marble kitchen. Catalina holds out a tray of burnt cookies; Peggy holds one burnt cookie between two fingers. Dialogue, in this exact order: (1) Catalina (the young woman with long dark-brown wavy hair and bronze tan) says hopefully, with a hesitant pause, in a warm, playful voice with a light Argentine Spanish accent: \"They're... rustic.\" (2) Peggy (the 83-year-old woman with the ash-silver bouffant bob and pearls) says dryly, after tapping the cookie once on the marble counter with a hard clunk sound, ending with a soft wicked chuckle, never a giggle, in a low, husky, smoky, dry American voice, unhurried, with real pauses: \"Harold had teeth like these, darling. ... God rest him.\" The cookie tap is one small wrist movement; nothing else is picked up or moved. Small natural movement only: breathing, blinking, small head turns and small hand gestures; no walking, no big gestures. Camera static or a very slow push-in. Only the character who is speaking moves her lips; the other listens and reacts with her face. Clear lip-sync. No music, no subtitles, no on-screen text, no other voices.",
+      "editor_notes": "Harold line kept (canon callback, good dark-but-safe joke); added 'darling' for rhythm. Made the cookie tap the only movement and asked for a clunk sound so the gag reads. 12 words."
+    },
+    {
+      "day": 7,
+      "date": "Sat 19 Dec",
+      "title": "No Phone For 24 Hours",
+      "start_image_prompt": "Sunny Palm Beach terrace overlooking the ocean. PEGGY (glamorous 83-year-old, same face as both Peggy references: refined slim face, high cheekbones, grey-green eyes, soft elegant makeup with rose-pink lips, shoulder-length voluminous ash-silver bouffant bob with soft flicked-out waves (not curly, not pure white), pearl stud earrings, natural proportions, normal-sized head), in big dark sunglasses, a white silk shirt and pearls, sits at a small table with one hand resting on a silver ice bucket that has a smartphone sitting upright in the ice, screen facing away. CATALINA (25, same face as reference: icy-blue cat-shaped eyes, deep bronze tan, long glossy dark-brown wavy hair, curvy figure), in a white sundress, sits opposite, staring longingly at the ice bucket. Bright morning light, both faces visible. Vertical 9:16, ultra-realistic photo, natural skin texture, natural hands with five fingers, natural proportions, no text, no captions, no logos, no watermark. No phone screen visible.",
+      "characters": [
+        "catalina",
+        "peggy"
+      ],
+      "dialogue": [
+        "PEGGY (pats the ice bucket): Twenty-four hours without the phone, darling.",
+        "CATALINA (staring at the bucket): How did you even survive the sixties?",
+        "PEGGY (slowly lowers her sunglasses, looks at her): Beautifully."
+      ],
+      "caption": "Day 7. I took @catalinabelmonte.mia's phone. Hour one and she's already negotiating. 📵 Could YOU last 24 hours? 👇 #12DaysOfChristmas #GrandmaKnowsBest #PeggyAndCatalina #AIcomedy",
+      "video_prompt": "10-second vertical 9:16 clip, ultra-realistic, continuing exactly from the start image. Scene: Palm Beach terrace. A smartphone sits in the ice of a silver ice bucket on the table. Peggy, in big sunglasses, rests a hand on the bucket; Catalina sits opposite staring at it. Dialogue, in this exact order: (1) Peggy (the 83-year-old woman with the ash-silver bouffant bob and pearls) says calmly, giving the ice bucket one small pat, in a low, husky, smoky, dry American voice, unhurried, with real pauses: \"Twenty-four hours without the phone, darling.\" (2) Catalina (the young woman with long dark-brown wavy hair and bronze tan) says staring longingly at the bucket, genuinely baffled, in a warm, playful voice with a light Argentine Spanish accent: \"How did you even survive the sixties?\" (3) Peggy (the 83-year-old woman with the ash-silver bouffant bob and pearls) says slowly lowering her sunglasses with one hand to look at Catalina over them, then a pause and a soft wicked chuckle, never a giggle, in a low, husky, smoky, dry American voice, unhurried, with real pauses: \"Beautifully.\" Small natural movement only: breathing, blinking, small head turns and small hand gestures; no walking, no big gestures. Camera static or a very slow push-in. Only the character who is speaking moves her lips; the other listens and reacts with her face. Clear lip-sync. No music, no subtitles, no on-screen text, no other voices.",
+      "editor_notes": "Strong as written; kept. Gave the sunglasses-lower the full beat before 'Beautifully' so the punchline has room. Phone screen faces away (avoids generated UI text). Caption flipped to Peggy posting, tagging Catalina. 15 words."
+    },
+    {
+      "day": 8,
+      "date": "Sun 20 Dec",
+      "title": "The Jumper On Ocean Drive",
+      "start_image_prompt": "Ocean Drive, Miami Beach, bright midday sun, palm trees and pastel art-deco hotels behind. CATALINA (25, same face as reference: icy-blue cat-shaped eyes, deep bronze tan, long glossy dark-brown wavy hair, curvy figure) stands on the left in an oversized red-and-green knitted reindeer Christmas jumper with a black leather skirt and knee-high boots, slightly flushed from the heat, tugging the collar away from her neck, mortified. PEGGY (glamorous 83-year-old, same face as both Peggy references: refined slim face, high cheekbones, grey-green eyes, soft elegant makeup with rose-pink lips, shoulder-length voluminous ash-silver bouffant bob with soft flicked-out waves (not curly, not pure white), pearl stud earrings, natural proportions, normal-sized head) stands beside her, perfectly cool and immaculate in a cream linen trouser suit, pearls, a wide white sun hat and big sunglasses, holding a small glass of iced lemonade. Candid phone-video feel. Vertical 9:16, ultra-realistic photo, natural skin texture, natural hands with five fingers, natural proportions, no text, no captions, no logos, no watermark.",
+      "characters": [
+        "catalina",
+        "peggy"
+      ],
+      "dialogue": [
+        "CATALINA (tugging the collar, through gritted teeth): Grandma, it's eighty-two degrees... and there's a reindeer on me.",
+        "PEGGY (cool, unbothered, sip): Darling, I've worn worse to my own weddings. [pause] All three."
+      ],
+      "caption": "Day 8: reindeer jumper on Ocean Drive. 82°F. Grandma wore linen. 🦌🥵 Pass or fail? 👇 #12DaysOfChristmas #GrandmaKnowsBest #PeggyAndCatalina #AIcomedy",
+      "video_prompt": "10-second vertical 9:16 clip, ultra-realistic, continuing exactly from the start image. Scene: Ocean Drive in hot midday sun. Catalina, flushed, wears a thick reindeer Christmas jumper; Peggy stands beside her, cool and immaculate in cream linen and a sun hat, holding iced lemonade. Dialogue, in this exact order: (1) Catalina (the young woman with long dark-brown wavy hair and bronze tan) says through gritted teeth, tugging the jumper collar, in a warm, playful voice with a light Argentine Spanish accent: \"Grandma, it's eighty-two degrees... and there's a reindeer on me.\" (2) Peggy (the 83-year-old woman with the ash-silver bouffant bob and pearls) says coolly and unbothered, after a small sip, with a real pause before 'All three', then a soft wicked chuckle, never a giggle, in a low, husky, smoky, dry American voice, unhurried, with real pauses: \"Darling, I've worn worse to my own weddings. ... All three.\" They stand still on the pavement; no walking. Small natural movement only: breathing, blinking, small head turns and small hand gestures; no walking, no big gestures. Camera static or a very slow push-in. Only the character who is speaking moves her lips; the other listens and reacts with her face. Clear lip-sync. No music, no subtitles, no on-screen text, no other voices.",
+      "editor_notes": "Original was Catalina alone with no punchline and no Peggy win. Added Peggy in frame, ice-cool in linen (visual win), with a three-marriages callback. Removed 'walking' (dialogue clips stay still). 'Mini skirt' -> skirt. 21 words."
+    },
+    {
+      "day": 9,
+      "date": "Mon 21 Dec",
+      "title": "Grandma's Chauffeur",
+      "start_image_prompt": "A palm-lined Palm Beach avenue in sunshine. CATALINA (25, same face as reference: icy-blue cat-shaped eyes, deep bronze tan, long glossy dark-brown wavy hair, curvy figure), in big sunglasses and a silk headscarf, sits at the wheel of a cream 1960s-style vintage convertible with chrome trim and tan leather seats, top down, both hands gripping the wheel nervously. PEGGY (glamorous 83-year-old, same face as both Peggy references: refined slim face, high cheekbones, grey-green eyes, soft elegant makeup with rose-pink lips, shoulder-length voluminous ash-silver bouffant bob with soft flicked-out waves (not curly, not pure white), pearl stud earrings, natural proportions, normal-sized head) sits in the back seat like royalty in a wide-brimmed white hat, silk scarf and big sunglasses, one gloved hand raised mid royal wave. Three-quarter front view showing both faces. Vertical 9:16, ultra-realistic photo, natural skin texture, natural hands with five fingers, natural proportions, no text, no captions, no logos, no watermark. No badges or number plate text.",
+      "characters": [
+        "catalina",
+        "peggy"
+      ],
+      "dialogue": [
+        "PEGGY (from the back seat, royal wave, unhurried): Slower, darling. I want them to see me.",
+        "CATALINA (gripping the wheel): We're going five miles an hour!",
+        "PEGGY (still waving, dry): Then stop entirely."
+      ],
+      "caption": "Day 9: chauffeur duty in Grandma's convertible. Top speed: 5 mph. 🚗 Did I pass? 👇 #12DaysOfChristmas #GrandmaKnowsBest #PeggyAndCatalina #AIcomedy",
+      "video_prompt": "10-second vertical 9:16 clip, ultra-realistic, continuing exactly from the start image. Scene: The cream vintage convertible rolls very slowly along a palm-lined Palm Beach avenue, top down, camera tracking smoothly in front. Catalina drives, gripping the wheel; Peggy sits in the back seat giving a slow royal wave. Dialogue, in this exact order: (1) Peggy (the 83-year-old woman with the ash-silver bouffant bob and pearls) says unhurried, from the back seat, mid royal wave, in a low, husky, smoky, dry American voice, unhurried, with real pauses: \"Slower, darling. I want them to see me.\" (2) Catalina (the young woman with long dark-brown wavy hair and bronze tan) says exasperated, eyes on the road, hands on the wheel, in a warm, playful voice with a light Argentine Spanish accent: \"We're going five miles an hour!\" (3) Peggy (the 83-year-old woman with the ash-silver bouffant bob and pearls) says dry and serene, still waving, in a low, husky, smoky, dry American voice, unhurried, with real pauses: \"Then stop entirely.\" The car moves at a crawl; no turning, no braking, no other cars. Small natural movement only: breathing, blinking, small head turns and small hand gestures; no walking, no big gestures. Camera static or a very slow push-in. Only the character who is speaking moves her lips; the other listens and reacts with her face. Clear lip-sync. No music, no subtitles, no on-screen text, no other voices.",
+      "editor_notes": "Joke kept. Swapped champagne for a royal wave (alcohol in a moving car is a brand-safety risk, and the wave sells 'I want them to see me'). Locked the car's description (cream 1960s convertible, chrome, tan leather) so it matches the finale gift: this episode quietly plants the present. 15 words."
+    },
+    {
+      "day": 10,
+      "date": "Tue 22 Dec",
+      "title": "The Date Approval",
+      "start_image_prompt": "Glamorous Miami rooftop at night with string lights and a gold Christmas tree. PEGGY (glamorous 83-year-old, same face as both Peggy references: refined slim face, high cheekbones, grey-green eyes, soft elegant makeup with rose-pink lips, shoulder-length voluminous ash-silver bouffant bob with soft flicked-out waves (not curly, not pure white), pearl stud earrings, natural proportions, normal-sized head), in an emerald silk gown and pearls, sits in a velvet armchair like a judge, holding a champagne glass. CATALINA (25, same face as reference: icy-blue cat-shaped eyes, deep bronze tan, long glossy dark-brown wavy hair, curvy figure), in a red satin midi dress, stands beside her, hopeful and nervous, one hand presenting a handsome dark-haired man in his late twenties in a navy blazer and open white shirt who stands just behind her with a confident smile. All three faces visible, Peggy's face closest to camera. Vertical 9:16, ultra-realistic photo, natural skin texture, natural hands with five fingers, natural proportions, no text, no captions, no logos, no watermark.",
+      "characters": [
+        "catalina",
+        "peggy",
+        "marco (extra, no reference)"
+      ],
+      "dialogue": [
+        "CATALINA (presenting him, hopeful): Grandma, this is Marco. He has a boat!",
+        "(Peggy looks Marco slowly up and down.)",
+        "PEGGY (to Catalina, soft): So did husband number three, darling. [pause] Is it in his own name?",
+        "(Marco's smile flickers.)"
+      ],
+      "caption": "Day 10. @catalinabelmonte.mia brought home a man with a boat. I've married one of those. 🛥️ Should he stay or go? 👇 #12DaysOfChristmas #GrandmaKnowsBest #PeggyAndCatalina #AIcomedy",
+      "video_prompt": "10-second vertical 9:16 clip, ultra-realistic, continuing exactly from the start image. Scene: Miami rooftop at night with string lights. Peggy sits in a velvet armchair holding champagne; Catalina stands beside her presenting Marco, a handsome man in a navy blazer standing just behind her. Marco never speaks. Dialogue, in this exact order: (1) Catalina (the young woman with long dark-brown wavy hair and bronze tan) says hopefully, gesturing towards Marco, in a warm, playful voice with a light Argentine Spanish accent: \"Grandma, this is Marco. He has a boat!\" (2) Peggy (the 83-year-old woman with the ash-silver bouffant bob and pearls) says softly, after slowly looking Marco up and down, then turning her eyes to Catalina, in a low, husky, smoky, dry American voice, unhurried, with real pauses: \"So did husband number three, darling. ... Is it in his own name?\" At the end Marco's confident smile flickers. Marco does not speak or move his lips. Small natural movement only: breathing, blinking, small head turns and small hand gestures; no walking, no big gestures. Camera static or a very slow push-in. Only the character who is speaking moves her lips; the other listens and reacts with her face. Clear lip-sync. No music, no subtitles, no on-screen text, no other voices.",
+      "editor_notes": "Marco was off-camera, which the model can't handle (Peggy would look at nothing). Put him in frame as a silent extra. Punchline now stacks two canon lines (boat husband + money in your own name). 'Slip dress' -> satin midi dress (filter). Peggy-posted caption. 22 words."
+    },
+    {
+      "day": 11,
+      "date": "Wed 23 Dec",
+      "title": "The Toast",
+      "characters": [
+        "catalina",
+        "peggy"
+      ],
+      "dialogue": [
+        "CATALINA (raising her glass, sincere): To Grandma... who taught me that love is free...",
+        "PEGGY (cuts in, raising her glass, sharp): ...and everything else, darling, stays in my name."
+      ],
+      "caption": "Day 11. @catalinabelmonte.mia wrote a lovely toast. I finished it. 🥂 Who said it better? 👇 #12DaysOfChristmas #GrandmaKnowsBest #PeggyAndCatalina #AIcomedy",
+      "superseded_start_image_job": "76215910-53cf-4f20-8b08-93172d7191f3 (old Peggy look, do not reuse)",
+      "start_image_prompt": "Elegant Palm Beach dining room on Christmas Eve, long candlelit table with gold-and-white Christmas decorations, a lit tree in the background. CATALINA (25, same face as reference: icy-blue cat-shaped eyes, deep bronze tan, long glossy dark-brown wavy hair, curvy figure), in a deep red satin midi dress and gold earrings, stands at the table raising a champagne glass, sincere. PEGGY (glamorous 83-year-old, same face as both Peggy references: refined slim face, high cheekbones, grey-green eyes, soft elegant makeup with rose-pink lips, shoulder-length voluminous ash-silver bouffant bob with soft flicked-out waves (not curly, not pure white), pearl stud earrings, natural proportions, normal-sized head) sits beside her at the head of the table in a cream silk blouse and double pearl necklace, holding her own champagne glass, a knowing look. Medium two-shot, both faces clearly visible, warm candlelight. Vertical 9:16, ultra-realistic photo, natural skin texture, natural hands with five fingers, natural proportions, no text, no captions, no logos, no watermark.",
+      "video_prompt": "10-second vertical 9:16 clip, ultra-realistic, continuing exactly from the start image. Scene: Christmas Eve dinner table, candlelight. Catalina and Peggy both hold champagne glasses. Dialogue, in this exact order: (1) Catalina (the young woman with long dark-brown wavy hair and bronze tan) says sincerely and warmly, raising her glass slightly, in a warm, playful voice with a light Argentine Spanish accent: \"To Grandma... who taught me that love is free...\" (2) Peggy (the 83-year-old woman with the ash-silver bouffant bob and pearls) says cutting in sharply, raising her own glass, then a soft wicked chuckle, never a giggle, in a low, husky, smoky, dry American voice, unhurried, with real pauses: \"...and everything else, darling, stays in my name.\" They only raise their glasses slightly; no clinking, no drinking. Small natural movement only: breathing, blinking, small head turns and small hand gestures; no walking, no big gestures. Camera static or a very slow push-in. Only the character who is speaking moves her lips; the other listens and reacts with her face. Clear lip-sync. No music, no subtitles, no on-screen text, no other voices.",
+      "editor_notes": "Swapped 'in the notebook' for 'stays in my name': sharper, pure Peggy canon, and it sets up the finale where she finally puts something in Catalina's hands. Removed clink/drink (keeps it to one small action). Peggy-posted caption. 16 words. Old start_image_job had the wrong Peggy, so wrote a new start_image_prompt (pass both Peggy refs)."
+    },
+    {
+      "day": 12,
+      "date": "Thu 24 Dec",
+      "title": "The Floor Test Rematch",
+      "notes": "Two clips joined in CapCut, plus an optional 5s button: (A) Peggy's dare, dialogue, start image only; (B) Catalina's silent no-hands rise with start and end frames (start = same start image as A, end = end_image_prompt); (C, optional, 5s) Peggy's verdict, start image = B's end frame. Real no-hands technique: arms straight out in front, lean far forward, rock once for momentum.",
+      "start_image_prompt": "Bright Palm Beach living room with a Christmas tree. CATALINA (25, same face as reference: icy-blue cat-shaped eyes, deep bronze tan, long glossy dark-brown wavy hair, curvy figure) sits cross-legged on the rug in blush-pink activewear (zip top, leggings, white socks, trainers), looking up nervously. PEGGY (glamorous 83-year-old, same face as both Peggy references: refined slim face, high cheekbones, grey-green eyes, soft elegant makeup with rose-pink lips, shoulder-length voluminous ash-silver bouffant bob with soft flicked-out waves (not curly, not pure white), pearl stud earrings, natural proportions, normal-sized head) stands above her in matching blush-pink activewear and her pearls, arms folded, small confident smile. Full bodies visible, wide enough that Catalina can stand up within the frame. Vertical 9:16, ultra-realistic photo, natural skin texture, natural hands with five fingers, natural proportions, no text, no captions, no logos, no watermark.",
+      "end_image_prompt": "Same room, same camera angle and same outfits as the start image. Catalina has just stood up on the rug, slightly wobbly, both arms still stretched straight out in front, shocked triumphant smile. Peggy stands beside her in the same place as before, arms folded, one eyebrow raised, unimpressed. Vertical 9:16, ultra-realistic photo, natural skin texture, natural hands with five fingers, natural proportions, no text, no captions, no logos, no watermark.",
+      "characters": [
+        "catalina",
+        "peggy"
+      ],
+      "dialogue": [
+        "CLIP A — PEGGY (looking down at her): Last challenge, darling. Up off the floor. No hands. [pause] I did it this morning. Twice.",
+        "CLIP A — CATALINA (small): Twice?!",
+        "CLIP B — no words: Catalina breathes in, arms straight out in front, leans far forward, rocks once, rises with a wobble to standing.",
+        "CLIP C (optional) — PEGGY (deadpan): Wobbly. [pause] I'll allow it."
+      ],
+      "caption": "Day 12: the floor test REMATCH. No hands. Grandma did it TWICE this morning. Did I pass? 👀👇 #12DaysOfChristmas #GrandmaKnowsBest #PeggyAndCatalina #AIcomedy",
+      "video_prompts": [
+        {
+          "clip": "A",
+          "duration": "10s",
+          "frames": "start image only",
+          "prompt": "10-second vertical 9:16 clip, ultra-realistic, continuing exactly from the start image. Scene: Palm Beach living room. Catalina sits cross-legged on the rug looking up; Peggy stands over her with arms folded. Dialogue, in this exact order: (1) Peggy (the 83-year-old woman with the ash-silver bouffant bob and pearls) says looking down at Catalina, unhurried and dry, with a real pause before 'I did it this morning', in a low, husky, smoky, dry American voice, unhurried, with real pauses: \"Last challenge, darling. Up off the floor. No hands. ... I did it this morning. Twice.\" (2) Catalina (the young woman with long dark-brown wavy hair and bronze tan) says in small disbelief, in a warm, playful voice with a light Argentine Spanish accent: \"Twice?!\" Catalina stays seated the whole clip. Small natural movement only: breathing, blinking, small head turns and small hand gestures; no walking, no big gestures. Camera static or a very slow push-in. Only the character who is speaking moves her lips; the other listens and reacts with her face. Clear lip-sync. No music, no subtitles, no on-screen text, no other voices."
+        },
+        {
+          "clip": "B",
+          "duration": "5-10s",
+          "frames": "start image + end image",
+          "prompt": "Vertical 9:16, ultra-realistic, silent clip, no dialogue, from the start frame to the end frame. One continuous movement: Catalina takes a breath, stretches both arms straight out in front of her, leans far forward over her crossed feet, rocks forward once for momentum and rises smoothly to standing without her hands touching the floor, finishing with a small wobble, arms still stretched forward, shocked triumphant smile. Peggy does not move except for raising one eyebrow; her arms stay folded. Realistic body mechanics and weight, natural hands, camera static. No music, no speech, no subtitles, no on-screen text."
+        },
+        {
+          "clip": "C (optional)",
+          "duration": "5s",
+          "frames": "start image = clip B end frame",
+          "prompt": "5-second vertical 9:16 clip, ultra-realistic, continuing exactly from the start image. Scene: Same living room. Catalina stands, slightly wobbly, beaming; Peggy stands beside her with arms folded and one eyebrow raised. Dialogue, in this exact order: (1) Peggy (the 83-year-old woman with the ash-silver bouffant bob and pearls) says deadpan, looking Catalina up and down, then a soft wicked chuckle, never a giggle, in a low, husky, smoky, dry American voice, unhurried, with real pauses: \"Wobbly. ... I'll allow it.\" Catalina just keeps beaming and catching her balance; she does not speak. Small natural movement only: breathing, blinking, small head turns and small hand gestures; no walking, no big gestures. Camera static or a very slow push-in. Only the character who is speaking moves her lips; the other listens and reacts with her face. Clear lip-sync. No music, no subtitles, no on-screen text, no other voices."
+        }
+      ],
+      "editor_notes": "'I did it at eighty-three' is just her age; 'this morning. Twice.' is a brag that wins. Added Catalina's 'Twice?!' as reaction. Clip B end frame said arms forward while the action ended with arms thrown up (contradiction); removed the arms-up so the action matches the end frame and stays one movement. Optional 5s clip C gives Peggy the last word. A = 17 words."
+    },
+    {
+      "day": 13,
+      "date": "Fri 25 Dec",
+      "title": "The Real Present (finale)",
+      "notes": "Three clips joined: (A) Christmas morning, Peggy holds out a small velvet box (new start_image_prompt), dialogue; (B) silent close-up insert: box opens to vintage car key and handwritten note, start + end frames; (C) driveway reveal: Catalina, arm around Peggy, holding the key beside the cream convertible with a red bow; Catalina reads the note, Peggy delivers the closer.",
+      "characters": [
+        "catalina",
+        "peggy"
+      ],
+      "dialogue": [
+        "A — PEGGY (holding out a small velvet box): Twelve challenges, darling. You passed... [pause] most of them.",
+        "A — CATALINA: Most?!",
+        "A — PEGGY (dry): Don't push it.",
+        "B — no words: close-up, Catalina's hands open the box: a vintage car key on a tan leather fob and a folded cream note card reading 'Petrol not included, darling.'",
+        "C — CATALINA (reading the note, delighted and outraged): The convertible?! [beat] 'Petrol not included'?!",
+        "C — PEGGY (soft, small wink): Never Botox. Never a surgeon. Never sorry. [pause] Merry Christmas, darling."
+      ],
+      "caption": "Twelve challenges. @catalinabelmonte.mia passed... most of them. 🚗🎄 Merry Christmas, darlings. What was YOUR best present ever? 👇 #12DaysOfChristmas #GrandmaKnowsBest #PeggyAndCatalina #AIcomedy",
+      "superseded_start_image_job": "670ea2af-e926-440c-a087-32c8ff0ec041 (old Peggy look, do not reuse)",
+      "start_image_prompt": "Palm Beach living room on Christmas morning, tall decorated tree, soft morning light. CATALINA (25, same face as reference: icy-blue cat-shaped eyes, deep bronze tan, long glossy dark-brown wavy hair, curvy figure) sits on the rug in pink silk pyjamas, looking up expectantly. PEGGY (glamorous 83-year-old, same face as both Peggy references: refined slim face, high cheekbones, grey-green eyes, soft elegant makeup with rose-pink lips, shoulder-length voluminous ash-silver bouffant bob with soft flicked-out waves (not curly, not pure white), pearl stud earrings, natural proportions, normal-sized head) sits on the sofa beside her in a cream silk blouse and double pearl necklace, holding out a small closed dark-green velvet box towards Catalina with a sly smile. Both faces clearly visible. Vertical 9:16, ultra-realistic photo, natural skin texture, natural hands with five fingers, natural proportions, no text, no captions, no logos, no watermark.",
+      "clip_b_start_image_prompt": "Extreme close-up, vertical 9:16: a young woman's hands with deep bronze tan and a neat nude manicure hold a small closed dark-green velvet ring-style box, in a warm Christmas-morning living room with soft bokeh tree lights and pink silk pyjama sleeves visible. Ultra-realistic, natural hands with five fingers, no text, no logos.",
+      "clip_b_end_image_prompt": "Same close-up, same hands and lighting: the velvet box is now open, revealing a single polished vintage car key on a tan leather fob, and a small folded cream note card propped in the lid with elegant handwritten ink that reads exactly: \"Petrol not included, darling.\" Ultra-realistic, natural hands with five fingers, no other text, no logos.",
+      "clip_c_start_image_prompt": "Sunny Palm Beach driveway on Christmas morning, palm trees. Parked behind them: a cream 1960s-style vintage convertible with chrome trim and tan leather seats, top down, a large red satin bow on the bonnet, no badges, no number plate text. CATALINA (25, same face as reference: icy-blue cat-shaped eyes, deep bronze tan, long glossy dark-brown wavy hair, curvy figure), in pink silk pyjamas, stands with one arm around PEGGY (glamorous 83-year-old, same face as both Peggy references: refined slim face, high cheekbones, grey-green eyes, soft elegant makeup with rose-pink lips, shoulder-length voluminous ash-silver bouffant bob with soft flicked-out waves (not curly, not pure white), pearl stud earrings, natural proportions, normal-sized head)'s shoulders, holding up the vintage car key and the small cream note card, overjoyed. Peggy, in a cream silk blouse, double pearl necklace and big sunglasses, looks serene and pleased with herself. Both faces clearly visible. Vertical 9:16, ultra-realistic photo, natural skin texture, natural hands with five fingers, natural proportions, no text other than the note card, no captions, no logos, no watermark.",
+      "video_prompts": [
+        {
+          "clip": "A",
+          "duration": "10s",
+          "frames": "start_image_prompt",
+          "prompt": "10-second vertical 9:16 clip, ultra-realistic, continuing exactly from the start image. Scene: Christmas morning by the tree. Peggy holds out a small dark-green velvet box towards Catalina, who is in pink silk pyjamas. Dialogue, in this exact order: (1) Peggy (the 83-year-old woman with the ash-silver bouffant bob and pearls) says warmly but dryly, holding out the box, with a real pause before 'most of them', in a low, husky, smoky, dry American voice, unhurried, with real pauses: \"Twelve challenges, darling. You passed... ... most of them.\" (2) Catalina (the young woman with long dark-brown wavy hair and bronze tan) says indignant and laughing, in a warm, playful voice with a light Argentine Spanish accent: \"Most?!\" (3) Peggy (the 83-year-old woman with the ash-silver bouffant bob and pearls) says bone dry, a soft wicked chuckle after, never a giggle, in a low, husky, smoky, dry American voice, unhurried, with real pauses: \"Don't push it.\" Catalina does not take or open the box in this clip. Small natural movement only: breathing, blinking, small head turns and small hand gestures; no walking, no big gestures. Camera static or a very slow push-in. Only the character who is speaking moves her lips; the other listens and reacts with her face. Clear lip-sync. No music, no subtitles, no on-screen text, no other voices."
+        },
+        {
+          "clip": "B",
+          "duration": "5s",
+          "frames": "clip_b_start_image_prompt + clip_b_end_image_prompt",
+          "prompt": "Vertical 9:16, ultra-realistic, silent close-up insert, no dialogue. From the start frame to the end frame: the hands slowly lift the lid of the small velvet box, revealing a vintage car key on a tan leather fob and a folded cream note card. Slight hand tremble of excitement, shallow depth of field, soft Christmas bokeh, camera static. Keep the note's handwriting exactly as in the end frame. No faces, no speech, no music, no subtitles."
+        },
+        {
+          "clip": "C",
+          "duration": "10s",
+          "frames": "clip_c_start_image_prompt",
+          "prompt": "10-second vertical 9:16 clip, ultra-realistic, continuing exactly from the start image. Scene: Palm Beach driveway, Christmas morning. The cream vintage convertible with a big red bow is parked behind them. Catalina stands with her arm around Peggy, holding up the car key and the note card. Dialogue, in this exact order: (1) Catalina (the young woman with long dark-brown wavy hair and bronze tan) says first overjoyed, then reading the note card and going delighted-outraged, in a warm, playful voice with a light Argentine Spanish accent: \"The convertible?! ... 'Petrol not included'?!\" (2) Peggy (the 83-year-old woman with the ash-silver bouffant bob and pearls) says softly and slowly, each phrase its own beat, then a small wink at the camera and a soft wicked chuckle, never a giggle, in a low, husky, smoky, dry American voice, unhurried, with real pauses: \"Never Botox. Never a surgeon. Never sorry. ... Merry Christmas, darling.\" They stay standing side by side; no running, no jumping, the car does not move. Small natural movement only: breathing, blinking, small head turns and small hand gestures; no walking, no big gestures. Camera static or a very slow push-in. Only the character who is speaking moves her lips; the other listens and reacts with her face. Clear lip-sync. No music, no subtitles, no on-screen text, no other voices."
+        }
+      ],
+      "editor_notes": "Clip B had Catalina speaking during a hands-only close-up (off-camera speaker = bad lip-sync), and clip C crammed scream + hug + dialogue. Now: A gets a 'Most?!' / 'Don't push it.' button; B is a silent insert with start/end frames so the 'Petrol not included, darling.' note is a legible prop; C reveals the car from Day 9 with a red bow, Catalina reads the note line on camera, and Peggy closes with the signature line. Hug moved into the start pose (arm around shoulders). Words: A 12, C 15. Old start_image_job had the wrong Peggy, so wrote a new start_image_prompt (pass both Peggy refs)."
+    }
+  ]
+}
