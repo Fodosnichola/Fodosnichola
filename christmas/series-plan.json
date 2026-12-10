@@ -1,0 +1,119 @@
+{
+  "series": "Peggy's 12 Days of Christmas",
+  "premise": "Peggy (83, Palm Beach grandmother) gave her granddaughter Catalina (25, Miami lifestyle model) a notebook labelled BUDGET instead of a present. Catalina must pass 12 challenges to earn her real present. Each episode is one 10s vertical reel with dialogue, ending on a beat that invites comments ('Did she pass?'). Finale on Christmas Day reveals the present: keys to Peggy's cream vintage convertible, note 'Petrol not included, darling.'",
+  "refs": {
+    "catalina": "101baad5-d20c-4f4f-9bf7-1f68bd40d94c",
+    "peggy": "661843cb-27a4-43fb-b17f-1b4ee58e36bd"
+  },
+  "look_rules": {
+    "catalina": "same face, icy-blue cat-shaped eyes, deep bronze tan, long glossy dark-brown wavy hair, curvy figure",
+    "peggy": "glamorous 83-year-old, same face, silver-white voluminous hair, natural proportions, normal-sized head, pearls, small diamond studs"
+  },
+  "voice_rules": {
+    "catalina": "warm, playful, light Argentine Spanish accent",
+    "peggy": "low, husky, smoky American; unhurried, dry, a little seductive; real pauses; laugh is a soft wicked chuckle, never a giggle; calls people 'darling'"
+  },
+  "generation_rules": [
+    "Image model nano_banana_2, 9:16, both refs passed when both characters appear",
+    "Video model kling3_0, 10s, 9:16, start_image required",
+    "One action per clip: dialogue clips have only small natural movement; hard physical movement goes in a separate silent clip with start and end frames",
+    "Avoid swimwear/bikini wording (content filter rejected it)",
+    "No on-screen text in prompts except props that need words (e.g. BUDGET notebook)"
+  ],
+  "episodes": [
+    {
+      "day": 1, "date": "Sun 13 Dec", "title": "The Challenge", "status": "done",
+      "start_image_job": "6dd43c40-760b-4ca7-9bf1-ac1ebbb8d880",
+      "video_job": "eaedade6-27ab-4e7a-8768-ed6d8f392c16",
+      "dialogue": ["CATALINA: A budget? Grandma... it's Christmas!", "PEGGY: Twelve challenges, darling. Pass them all... and you get the real present. (soft wicked chuckle)"],
+      "caption": "She gave me a NOTEBOOK. 📓 12 challenges to earn my real present. Should I even try? 👇"
+    },
+    {
+      "day": 2, "date": "Mon 14 Dec", "title": "$50 Christmas Dinner",
+      "start_image_prompt": "Catalina in a bright upscale Miami supermarket aisle, holding a single fifty-dollar bill and a small shopping basket containing only a bottle of champagne, wearing a white crop top, high-waisted jeans and gold hoops, looking at the camera in panic. Candid phone-video feel, ultra-realistic, natural hands, no logos.",
+      "characters": ["catalina"],
+      "dialogue": ["CATALINA (to camera, whispering): Challenge two. Christmas dinner for fifty dollars. [pause] I already spent forty on champagne.", "She looks down at the basket and bites her lip."],
+      "caption": "Day 2: $50 Christmas dinner. I may have prioritised. 🥂 What would YOU buy with $10? 👇"
+    },
+    {
+      "day": 3, "date": "Tue 15 Dec", "title": "Wrap It Properly",
+      "start_image_prompt": "Luxurious Palm Beach living room with Christmas tree. Catalina sits on a white rug in pink silk pyjamas holding up a lumpy, badly wrapped present with sticky tape in her hair. Peggy stands beside her in a cream silk robe and pearls, holding a perfectly wrapped gold box with a silk bow, looking down at Catalina's present with one eyebrow raised. Warm fairy lights, ultra-realistic, natural hands, no text.",
+      "characters": ["catalina", "peggy"],
+      "dialogue": ["CATALINA (proud): Done! Perfect!", "PEGGY (looking at it, deadpan): Darling. [pause] It looks like it lost a fight.", "Catalina's smile drops."],
+      "caption": "Day 3: wrapping challenge. Be honest, pass or fail? 🎁👇"
+    },
+    {
+      "day": 4, "date": "Wed 16 Dec", "title": "Light Up The Palm",
+      "start_image_job": "0c857b3d-046f-413d-820f-a7e8f66b464b",
+      "characters": ["catalina", "peggy"],
+      "dialogue": ["PEGGY (from her chair, sipping champagne): Higher, darling. Higher.", "CATALINA (from the ladder, tangled in lights): Grandma, I'm literally on the top step!", "PEGGY (sharp): Then grow."],
+      "caption": "Day 4: Grandma 'helped'. 🌴✨ Who's the Peggy in your family? 👇"
+    },
+    {
+      "day": 5, "date": "Thu 17 Dec", "title": "Carol For The Ladies",
+      "start_image_prompt": "Elegant Palm Beach drawing room with a grand piano and Christmas tree. Catalina stands nervously by the piano in a red velvet mini dress holding a carol sheet. Behind her, on cream sofas, sit several glamorous elderly ladies in pearls and silk holding champagne, watching her critically, Peggy in the centre in an emerald silk blouse. Ultra-realistic, natural hands, no text.",
+      "characters": ["catalina", "peggy"],
+      "dialogue": ["CATALINA (singing sweetly, slightly off-key): Jingle bells, jingle bells...", "PEGGY (leaning to camera, soft): Twelve friends. [pause] Every one of them would bring a lawyer."],
+      "caption": "Day 5: singing for Grandma's friends. The lady on the left hasn't blinked since. 🎶 Pass? 👇"
+    },
+    {
+      "day": 6, "date": "Fri 18 Dec", "title": "Cookies, Not Charcoal",
+      "start_image_prompt": "Bright white marble Palm Beach kitchen decorated for Christmas. Catalina in a red apron over a white top, flour on her cheek, proudly holds out a tray of very burnt Christmas cookies. Peggy, in a cream silk blouse and pearls, holds one cookie up between two fingers, inspecting it. Ultra-realistic, natural hands, no text.",
+      "characters": ["catalina", "peggy"],
+      "dialogue": ["CATALINA: They're... rustic.", "PEGGY (taps the cookie on the counter, it clunks; dry): Harold had teeth like these. [pause] God rest him. (soft wicked chuckle)"],
+      "caption": "Day 6: baking challenge. Rustic is a style. 🍪 Would you eat one? 👇"
+    },
+    {
+      "day": 7, "date": "Sat 19 Dec", "title": "No Phone For 24 Hours",
+      "start_image_prompt": "Sunny Palm Beach terrace. Peggy, in big sunglasses, a white silk shirt and pearls, sits at a table holding a silver ice bucket with a smartphone inside it. Catalina, in a white sundress, sits opposite, staring longingly at the ice bucket. Bright morning light, ultra-realistic, natural hands, no text, no screen visible.",
+      "characters": ["catalina", "peggy"],
+      "dialogue": ["PEGGY: Twenty-four hours without the phone, darling.", "CATALINA (staring at the bucket): How did you even survive the sixties?", "PEGGY (slowly lowering her sunglasses): Beautifully."],
+      "caption": "Day 7: 24 hours, no phone. Hour one and she's already negotiating. 📵 Could YOU do it? 👇"
+    },
+    {
+      "day": 8, "date": "Sun 20 Dec", "title": "The Jumper On Ocean Drive",
+      "start_image_prompt": "Catalina walking on Ocean Drive, Miami Beach, in daylight, palm trees and pastel art-deco hotels behind her. She wears an oversized ugly red-and-green knitted reindeer Christmas jumper with a black leather mini skirt and knee-high boots, looking at the camera with mortified embarrassment. Candid phone-video feel, ultra-realistic, natural hands, no text, no logos.",
+      "characters": ["catalina"],
+      "dialogue": ["CATALINA (to camera, through gritted teeth): Grandma says the reindeer jumper 'builds character'. [pause] It's eighty-two degrees."],
+      "caption": "Day 8: ugly jumper on Ocean Drive. In 82°F. 🦌🥵 Pass or fail? 👇"
+    },
+    {
+      "day": 9, "date": "Mon 21 Dec", "title": "Grandma's Chauffeur",
+      "start_image_prompt": "A palm-lined Palm Beach drive in sunshine. Catalina in big sunglasses and a silk headscarf sits at the wheel of a cream vintage convertible, both hands gripping the wheel nervously. Peggy sits in the back seat like royalty in a wide-brimmed white hat, scarf and big sunglasses, holding a coupe of champagne. Ultra-realistic, natural hands, no text, no logos.",
+      "characters": ["catalina", "peggy"],
+      "dialogue": ["PEGGY (from the back, unhurried): Slower, darling. I want them to see me.", "CATALINA: We're going five miles an hour!", "PEGGY: Then stop entirely."],
+      "caption": "Day 9: chauffeur duty in Grandma's convertible. 🚗 Did she pass? 👇"
+    },
+    {
+      "day": 10, "date": "Tue 22 Dec", "title": "The Date Approval",
+      "start_image_prompt": "Glamorous Miami rooftop at night with string lights and a gold Christmas tree. Peggy, in an emerald silk gown and pearls, sits in a velvet armchair like a judge, holding a champagne glass. Catalina, in a red satin slip dress, stands beside her looking hopeful and nervous, gesturing off-camera towards someone. Ultra-realistic, natural hands, no text.",
+      "characters": ["catalina", "peggy"],
+      "dialogue": ["CATALINA (hopeful): Grandma, this is Marco. He has a boat!", "PEGGY (looks him up and down off-camera, then to Catalina, soft): Darling... [pause] that's how I met husband number three."],
+      "caption": "Day 10: bring a Christmas Eve date Grandma approves of. Verdict…? 🛥️ 👇"
+    },
+    {
+      "day": 11, "date": "Wed 23 Dec", "title": "The Toast",
+      "start_image_job": "76215910-53cf-4f20-8b08-93172d7191f3",
+      "characters": ["catalina", "peggy"],
+      "dialogue": ["CATALINA (raising her glass, sincere): To Grandma, who taught me that love is free...", "PEGGY (sharp, raising her glass): ...and everything else is in the notebook."],
+      "caption": "Day 11: the Christmas Eve toast. She stole it. 🥂 Pass? 👇"
+    },
+    {
+      "day": 12, "date": "Thu 24 Dec", "title": "The Floor Test Rematch",
+      "notes": "Two clips joined in CapCut: (A) Peggy's dare, talking; (B) Catalina's silent rise with start and end frames. Real no-hands technique: arms straight out in front, lean far forward, rock once for momentum.",
+      "start_image_prompt": "Bright Palm Beach living room with Christmas tree. Catalina sits cross-legged on the rug in blush-pink activewear (zip top, leggings, white socks, trainers), looking up nervously. Peggy stands above her in matching blush-pink activewear, arms folded, small smile. Ultra-realistic, natural hands, natural proportions, no text.",
+      "end_image_prompt": "Same room and outfits. Catalina has just stood up, slightly wobbly, arms still stretched forward, triumphant shocked smile. Peggy beside her raises one eyebrow, unimpressed. Ultra-realistic, natural hands, no text.",
+      "characters": ["catalina", "peggy"],
+      "dialogue": ["CLIP A — PEGGY (looking down): Last challenge, darling. Up off the floor. [pause] No hands. I did it at eighty-three.", "CLIP B — no words: Catalina breathes in, arms straight out in front, leans far forward, rocks once, rises with a wobble, then throws her arms up."],
+      "caption": "Day 12: the floor test REMATCH. Grandma did it at 83. Did I? 👀👇"
+    },
+    {
+      "day": 13, "date": "Fri 25 Dec", "title": "The Real Present (finale)",
+      "notes": "Three clips joined: (A) Christmas morning, Peggy hands a small velvet box; (B) close-up: box opens to vintage car keys and a folded note; (C) Catalina screams with joy and hugs Peggy, Peggy delivers the last line.",
+      "start_image_job": "670ea2af-e926-440c-a087-32c8ff0ec041",
+      "characters": ["catalina", "peggy"],
+      "dialogue": ["A — PEGGY: Twelve challenges, darling. You passed... [pause] most of them.", "B — CATALINA (reading the note): 'Petrol not included'?!", "C — PEGGY (soft, wink): Never Botox. Never a surgeon. Never sorry. Merry Christmas, darling."],
+      "caption": "She said I passed 'most of them'. 🥹🚗 Merry Christmas from me and Grandma. What was YOUR best present ever? 👇"
+    }
+  ]
+}
