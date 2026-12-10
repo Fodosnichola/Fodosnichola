@@ -50,3 +50,10 @@ Not reviewed: day03, day09, day12C and day13A. They appeared after the review st
 
 Rejected first versions are kept in clips/v1_rejected/.
 Not audio-reviewed (upload was blocked for the reviewer): day03, day09, day12C, day13A. Visual check only: faces correct, no glitches.
+
+## Round 2 — after the user's review
+
+- **Catalina's voice**: the user said Catalina's voice was wrong (Peggy's was right). Cloned her real voice from the user's video (element 62499edd…). Ran voice_change on every clip where she speaks, then spliced the converted audio back in **only during her lines** (timestamps from per-clip audio analysis), with 60 ms crossfades and level matching. Peggy's audio is untouched. Fixed clips are in `clips_vc/`. Splice edges checked: no level jumps beyond what the original audio already had.
+- **Day 5 remade**: the old version had four near-identical silver-haired ladies and faces warping at the end. New start frame: Peggy front and centre in emerald silk, only two friends (copper-red curls, jet-black bob) who look nothing like her. New clip checked frame-by-frame: faces stable, full dialogue, correct lip-sync, Peggy's voice female. Old one kept in `clips/v1_rejected/day05_four_ladies.mp4`.
+- **Day 13C**: Peggy's last words "Merry Christmas, darl—" were cut off by the end of the clip. Trimmed to end cleanly on "…never sorry." Finale is now 23.7 s.
+- Previous finals moved to `final/old_v1/`.
